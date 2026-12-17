@@ -1,0 +1,5 @@
+
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,"Normal input","483 valid records with no missing prices or invalid dates","483 records and all checks passed","PASS","Terminal output from validate_data.py"
+T02,"Missing or empty input","Empty input should be detected","Empty input detected successfully","PASS","Terminal output from validate_data.py"
+T03,"Constraint violation","Invalid ISO date should be detected","One invalid date detected successfully","PASS","Synthetic invalid-date test output"

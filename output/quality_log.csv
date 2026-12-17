@@ -1,0 +1,6 @@
+Cleaning Operation,Records Affected,Action Taken
+Exact duplicate removal,25,Kept first occurrence
+Invalid date handling,10,Quarantined invalid dates
+Missing unit price,7,Quarantined missing prices
+Category standardization,483,Trimmed spaces and standardized capitalization
+Revenue calculation,444,Calculated quantity multiplied by unit price
